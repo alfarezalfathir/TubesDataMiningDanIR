@@ -1,0 +1,1 @@
+Evaluasi sistem informasi memerlukan pengujian ketepatan, kelengkapan dokumen, serta kejelasan antarmuka pengguna. Dokumentasi kode dan studi kasus mempermudah pemeriksaan hasil pemrosesan teks.
