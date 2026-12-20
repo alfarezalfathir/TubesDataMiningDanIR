@@ -1,1 +1,0 @@
-Sistem temu balik informasi membantu pengguna menelusuri dan menemukan dokumen yang paling relevan dengan kebutuhan pencarian. Proses indeksasi dan pencocokan kueri menentukan ketepatan hasil yang ditampilkan kepada pengguna.
